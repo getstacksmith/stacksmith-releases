@@ -50,7 +50,7 @@ law. Your statutory rights are unaffected. See the
 
 ## Legacy macOS GUI
 
-The macOS GUI is discontinued. Historical tags beginning with `v` and the
-existing update feed are retained for legacy installations. The
+The macOS GUI is discontinued. GUI downloads and updates are no longer
+available. The
 [archived agent instructions](agent-skill/) describe the discontinued GUI and
 its bundled MCP server.
