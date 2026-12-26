@@ -1,5 +1,9 @@
 # Stacksmith (for Codex)
 
+> **Legacy documentation.** The Stacksmith macOS GUI is discontinued.
+> These instructions cover the archived GUI integration. For the supported
+> CLI and daemon, see the [CLI documentation](https://getstacksmith.app/docs).
+
 This file teaches Codex to author `.stacksmith.yml` config files and to drive a running
 Stacksmith macOS app through its MCP server. It is self-contained; everything Codex needs is
 below.

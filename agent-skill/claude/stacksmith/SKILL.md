@@ -15,6 +15,10 @@ description: >-
 
 # Stacksmith
 
+> **Legacy documentation.** The Stacksmith macOS GUI is discontinued.
+> These instructions cover the archived GUI integration. For the supported
+> CLI and daemon, see the [CLI documentation](https://getstacksmith.app/docs).
+
 Stacksmith is a native macOS app that runs a whole local development stack from a single
 `.stacksmith.yml` file in the project root. Every runnable thing has a role (an **app**,
 **worker**, **job**, or **tunnel**), plus optional **links**. Stacksmith starts components

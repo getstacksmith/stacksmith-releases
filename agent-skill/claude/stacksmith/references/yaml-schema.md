@@ -1,5 +1,9 @@
 # `.stacksmith.yml` schema
 
+> **Legacy documentation.** The Stacksmith macOS GUI is discontinued.
+> These instructions cover the archived GUI integration. For the supported
+> CLI and daemon, see the [CLI documentation](https://getstacksmith.app/docs).
+
 The complete, exact schema Stacksmith accepts. Stacksmith validates strictly and **rejects
 unknown fields**, so only use the keys listed here. The file lives at the project root and is
 named exactly `.stacksmith.yml`.

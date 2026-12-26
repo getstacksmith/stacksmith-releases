@@ -1,74 +1,56 @@
 # Stacksmith
 
-[![Nice](https://api.nice.sbs/badge/n_Ie7NsW1dtjQ6.svg)](https://nice.sbs/button?id=n_Ie7NsW1dtjQ6)
-
-This public repository hosts release downloads and public issue tracking for
-[Stacksmith](https://getstacksmith.app/), a macOS app for running and inspecting
-local development stacks.
-It also hosts releases of the free `stacksmith` command-line tool.
-
-The application source code is not published here.
-
-## Downloads
-
-Use the latest release from the
-[Releases](https://github.com/getstacksmith/stacksmith-releases/releases) page,
-or download Stacksmith from [getstacksmith.app](https://getstacksmith.app/).
-App releases are tagged `v…`; command-line tool releases are tagged `cli-v…`.
-
-## Updates
-
-Release archives are Developer ID signed and notarized by Apple. Stacksmith may
-also use release assets from this repository for in-app update delivery.
+[Stacksmith](https://getstacksmith.app/) is a free CLI and local daemon for running
+development stacks on Apple silicon Macs with macOS 14 or later. This repository
+hosts release downloads, documentation and public issue tracking.
 
 ## Command-line tool
-
-`stacksmith` runs the same stacks from the terminal, with no need for the app.
-It is free. It needs an Apple silicon Mac running macOS 14 or later.
 
 ```sh
 brew install getstacksmith/tap/stacksmith
 ```
 
-Then, in a folder with a `.stacksmith.yml`:
+Follow the [quick start](https://getstacksmith.app/docs#quick-start) to try a local
+server and smoke test. For a new project, run `stacksmith init` to create a starter
+`.stacksmith.yml`. Review its commands before running the stack.
+
+In a project with a `.stacksmith.yml`, run these commands one at a time.
 
 ```sh
-stacksmith up          # start the stack and stream its logs; Ctrl-C stops it
-stacksmith up -d       # start it in the background
-stacksmith status      # component state
-stacksmith logs -f     # follow logs
-stacksmith down        # stop it
+stacksmith validate
+stacksmith up -d
+stacksmith status
+stacksmith logs
+stacksmith diagnose
+stacksmith down
 ```
 
-Run `stacksmith --help` for everything else, including `run`, `diagnose`,
-`secrets`, and `init`.
+The daemon starts on demand, manages processes across terminal sessions and exits
+when idle. Use `stacksmith up` to stream logs in the foreground and press Ctrl-C
+to stop the components it started. For other commands, run `stacksmith --help`
+or read the [CLI documentation](https://getstacksmith.app/docs).
 
-Stacks run in a background daemon that starts on first use and exits when
-nothing is running, so any terminal can check on them or stop them. The app
-and the CLI share projects and Keychain secrets. A project can be run by
-only one of them at a time.
+## Releases
 
-CLI releases are tagged `cli-v…`. Direct downloads are on the
-[Releases](https://github.com/getstacksmith/stacksmith-releases/releases) page;
-they are Developer ID signed and notarized.
+Look for tags starting with `cli-v` on the
+[Releases page](https://github.com/getstacksmith/stacksmith-releases/releases).
+The CLI and daemon are the only supported product.
 
-## Agent skill (Claude & Codex)
+## Issues and support
 
-The [`agent-skill/`](agent-skill/) folder contains an installable skill that teaches AI
-coding agents to author `.stacksmith.yml` files and control a running Stacksmith app through
-its MCP server. It covers both Claude Code (an Agent Skill) and Codex CLI (an `AGENTS.md`).
-See [agent-skill/README.md](agent-skill/README.md) for install steps.
+[Report an issue](https://github.com/getstacksmith/stacksmith-releases/issues)
+with the output of `stacksmith --version`, your macOS version and the smallest
+example that reproduces the problem. Remove private data and secrets before
+posting configurations or logs.
 
-## Issues
+Support and maintenance are best effort. There is no guaranteed response time,
+fix or release schedule. Stacksmith is provided as is to the extent permitted by
+law. Your statutory rights are unaffected. See the
+[terms of use](https://getstacksmith.app/terms).
 
-Use
-[GitHub Issues](https://github.com/getstacksmith/stacksmith-releases/issues) for
-public bug reports, feature requests, and release-specific problems.
+## Legacy macOS GUI
 
-Do not post licence keys, order details, private project files, logs containing
-secrets, or other sensitive information in public issues.
-
-## Support
-
-For product information, purchase links, documentation, and support, visit
-[getstacksmith.app](https://getstacksmith.app/).
+The macOS GUI is discontinued. Historical tags beginning with `v` and the
+existing update feed are retained for legacy installations. The
+[archived agent instructions](agent-skill/) describe the discontinued GUI and
+its bundled MCP server.

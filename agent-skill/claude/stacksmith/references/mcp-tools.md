@@ -1,5 +1,9 @@
 # Stacksmith MCP server
 
+> **Legacy documentation.** The Stacksmith macOS GUI is discontinued.
+> These instructions cover the archived GUI integration. For the supported
+> CLI and daemon, see the [CLI documentation](https://getstacksmith.app/docs).
+
 The bundled `stacksmith-mcp` helper exposes the running app's state and controls over a local
 Unix socket. The app remains the owner of all processes; the helper only forwards requests.
 

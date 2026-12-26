@@ -1,5 +1,9 @@
 # Stacksmith agent skill
 
+> **Legacy documentation.** The Stacksmith macOS GUI is discontinued.
+> These instructions cover the archived GUI integration. For the supported
+> CLI and daemon, see the [CLI documentation](https://getstacksmith.app/docs).
+
 Helpers that teach AI coding agents to **author `.stacksmith.yml` files** and **control a
 running Stacksmith app** through its MCP server. Two front-ends share one body of knowledge:
 
